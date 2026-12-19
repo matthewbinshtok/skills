@@ -46,9 +46,10 @@ conventions; a preference is not a finding.
   callers and data already in place. Name the signal that shows the change working and the one
   that shows it failing; a change nobody would notice breaking is a finding.
 
-- **Serve the reviewer.** In a stack, each change should be understandable and verifiable alone,
-  in an order that proves the work. Its description says why it exists and names the gaps a later
-  change fills.
+- **Serve the reviewer.** When a refactor obscures a behavior change, recommend moving the refactor
+  into a separate PR first, with no change in behavior. In a stack, each change should be
+  understandable and verifiable alone, in an order that proves the work. Its description says why
+  it exists and names the gaps a later change fills.
 
 ## Findings
 
